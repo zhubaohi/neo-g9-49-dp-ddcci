@@ -72,20 +72,6 @@ Verify the extracted `.img` before flashing:
 
 ---
 
-## Recommended DDC/CI Tools
-
-Tested working over DisplayPort (`brightness` / `contrast` confirmed on 49" Neo G9 running `1015.0` + this patch):
-
-- **[ControlMyMonitor (NirSoft)](https://www.nirsoft.net/utils/control_my_monitor.html)** — Best tool for inspecting and testing all VCP codes (GUI + CLI).
-- **[Twinkle Tray](https://twinkletray.com/)** / **[Monitorian](https://github.com/emoacht/Monitorian)** — Lightweight Windows tray utilities for daily brightness/contrast/hotkeys.
-- **[winddcutil](https://github.com/scottaxcell/winddcutil)** (Windows) / **`ddcutil`** (Linux) / **BetterDisplay** or **`m1ddc`** (macOS) — CLI control and scripting.
-
-Useful VCP codes advertised by the firmware (`Leon2M 0x0f9888`):
-- `0x10` Brightness, `0x12` Contrast, `0x14` Color Preset, `0x16`/`0x18`/`0x1A` RGB Gain
-- `0x60` Input Source, `0x62` Volume, `0x8D` Mute, `0xD6` Power Mode, `0xDC` Picture Mode
-
----
-
 ## Recovery & Safety Notes
 
 1. **Pre-flash RAM validation:** Both the USB ISP controller and `Leon2M` verify the whole-file 16-bit checksum and header in RAM **before** erasing SPI flash. A corrupted file or read error aborts safely without writing flash.
