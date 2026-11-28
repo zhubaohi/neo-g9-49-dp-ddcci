@@ -51,8 +51,11 @@ Requires Python 3 (standard library only — zero external dependencies).
 
 ## Option 2: Download Pre-Patched Firmware
 
-Download `M-A9549GGPA-0000.0[4065].img` from the [Releases](../../releases) page and verify its checksum before flashing:
+Download `M-A9549GGPA-0000.0_4065_DP_DDCCI.zip` from the [Releases](../../releases) page and extract `M-A9549GGPA-0000.0[4065].img` *(packaged in a `.zip` so GitHub preserves the `[4065]` brackets required by Samsung's updater)*.
 
+Verify the extracted `.img` before flashing:
+
+- **Extracted filename:** `M-A9549GGPA-0000.0[4065].img`
 - **Size:** `7,878,784` bytes
 - **SHA-256:** `70b3e49b45a9c6f9cf300834d4abe50454a7baefaf653f1bb206266f7dd4cd53`
 
